@@ -1,1 +1,5 @@
+[![make.fun · u-bryanphan-your-keyboard-has-a-confession-79b3cc5a](https://make.fun/badge/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a.svg)](https://make.fun/bounty/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-your-keyboard-has-a-confession-79b3cc5a)
+[![rank](https://make.fun/badge/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a/whiskeyvvv/keyboard-confession/rank.svg)](https://make.fun/bounty/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-your-keyboard-has-a-confession-79b3cc5a)
+[![reward](https://make.fun/badge/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a/whiskeyvvv/keyboard-confession/reward.svg)](https://make.fun/bounty/u-bryanphan-your-keyboard-has-a-confession-79b3cc5a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-your-keyboard-has-a-confession-79b3cc5a)
+
 # keyboard-confession
