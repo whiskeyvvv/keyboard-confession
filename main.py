@@ -3,7 +3,7 @@ import os
 # The keyboard confesses in its own voice. Everything a person types gets
 # drafted honestly first -- and the backspace key is the one who reads it.
 LINE = (
-    "I confess: my backspace key has heard more of your true feelings "
+    "I confess: my backspace key knows more of your true feelings "
     "than your therapist, your lawyer, and your group chat combined."
 )
 
