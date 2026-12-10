@@ -1,10 +1,12 @@
 import os
 
-# The keyboard confesses in its own voice. Everything a person types gets
-# drafted honestly first -- and the backspace key is the one who reads it.
+# The keyboard confesses in its own voice. Of everything typed on it,
+# one sentence has survived three years of Fridays unedited, undeleted,
+# and entirely unmeant -- and the backspace key, which reads every
+# draft, has never once been asked to touch it.
 LINE = (
-    "I confess: my backspace key knows more of your true feelings "
-    "than your therapist, your lawyer, and your group chat combined."
+    "You've typed \"I'll refactor it later\" every Friday for three years. "
+    "It's the only sentence my backspace has never touched."
 )
 
 
